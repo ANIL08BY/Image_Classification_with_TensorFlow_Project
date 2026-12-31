@@ -1,0 +1,9 @@
+streamlit
+tensorflow-cpu
+huggingface-hub
+numpy
+pandas
+scikit-learn
+joblib
+Pillow
+xgboost
